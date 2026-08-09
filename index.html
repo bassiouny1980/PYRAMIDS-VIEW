@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق على سفح الأهرامات | إقامة مميزة في الجيزة</title>
+    <meta name="description" content="فندق مميز على سفح أهرامات الجيزة بمساحة 2000 متر مربع، يضم 18 غرفة، بلاتوه بمساحة 750 مترًا وارتفاع 13 مترًا، بالإضافة إلى مساحات تخزين.">
+    <meta name="keywords" content="فندق على سفح الأهرامات, فندق في الجيزة, فنادق الأهرامات, Pyramids Hotel, Giza Hotel, Hotel near Pyramids, Pyramids View Hotel">
+    
+    <!-- خطوط جوجل العربية الفاخرة -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --sand: #f5f5dc;
+            --ivory: #fdfbf7;
+            --dark-brown: #3d2b1f;
+            --gold: #c5a059;
+            --gold-hover: #b08d48;
+            --white: #ffffff;
+            --charcoal: #262626;
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--ivory);
+            color: var(--charcoal);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* الهيدر التفاعلي */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+            background: linear-gradient(to bottom, rgba(0,0,0,0.7), transparent);
+        }
+
+        header.scrolled {
+            background: rgba(253, 251, 247, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            padding: 15px 5%;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: 2px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        header.scrolled .logo {
+            color: var(--dark-brown);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            align-items: center;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--white);
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        header.scrolled nav ul li a {
+            color: var(--charcoal);
+        }
+
+        nav ul li a:hover {
+            color: var(--gold);
+        }
+
+        .menu-toggle {
+            display: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        header.scrolled .menu-toggle {
+            color: var(--dark-brown);
+        }
+
+        /* أزرار التحكم (لغة وعملة) */
+        .controls-box {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .lang-switch, .currency-switch {
+            background: transparent;
+            border: 1px solid var(--white);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85rem;
+            font-family: 'Cairo', sans-serif;
+            transition: var(--transition);
+        }
+
+        header.scrolled .lang-switch, header.scrolled .currency-switch {
+            border-color: var(--dark-brown);
+            color: var(--dark-brown);
+        }
+
+        .lang-switch:hover, .currency-switch:hover {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--white) !important;
+        }
+
+        /* الـ Hero Section */
+        .hero {
+            height: 100vh;
+            background-image: linear-gradient(to bottom, rgba(38,38,38,0.3), rgba(38,38,38,0.6)), url('7f33387e-5294-411b-b9cf-310a56008aa2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            color: var(--white);
+            position: relative;
+        }
+
+        .hero-badge {
+            background-color: rgba(197, 160, 89, 0.2);
+            border: 1px solid var(--gold);
+            color: var(--white);
+            padding: 6px 20px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+            backdrop-filter: blur(5px);
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            max-width: 900px;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 650px;
+            margin-bottom: 35px;
+            opacity: 0.9;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .btn {
+            padding: 14px 32px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            font-size: 1rem;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .btn-gold {
+            background-color: var(--gold);
+            color: var(--white);
+            border: 1px solid var(--gold);
+        }
+
+        .btn-gold:hover {
+            background-color: var(--gold-hover);
+            border-color: var(--gold-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--white);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(255,255,255,0.1);
+            border-color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* مؤشرات الهيرو السريعة */
+        .hero-indicators {
+            position: absolute;
+            bottom: 0;
+            width: 80%;
+            max-width: 1100px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-bottom: none;
+            border-radius: 15px 15px 0 0;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 20px;
+            text-align: center;
+        }
+
+        .indicator-item h3 {
+            font-size: 1.8rem;
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .indicator-item p {
+            font-size: 0.9rem;
+            color: var(--white);
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        /* تنسيق الأقسام العامة */
+        section {
+            padding: 100px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px auto;
+        }
+
+        .section-title span {
+            color: var(--gold);
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--dark-brown);
+            font-weight: 700;
+        }
+
+        /* Atrium & Pool Section */
+        .atrium-section {
+            position: relative;
+            overflow: hidden;
+            color: var(--white);
+        }
+
+        .atrium-section .section-title h2 {
+            color: var(--white);
+        }
+
+        .atrium-content-box {
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 50px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(197, 160, 89, 0.4);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .atrium-content-box p {
+            font-size: 1.25rem;
+            line-height: 2.2;
+            color: var(--white);
+            opacity: 0.95;
+        }
+
+        /* Split Layout */
+        .split-layout {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .split-text {
+            flex: 1;
+        }
+
+        .split-text h2 {
+            font-size: 2.3rem;
+            color: var(--dark-brown);
+            margin-bottom: 20px;
+        }
+
+        .split-text p {
+            font-size: 1.1rem;
+            color: var(--charcoal);
+            opacity: 0.85;
+            line-height: 2;
+        }
+
+        .split-img {
+            flex: 1;
+        }
+
+        .split-img img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            cursor: pointer;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 35px rgba(197, 160, 89, 0.1);
+        }
+
+        .feature-card i {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 2.2rem;
+            color: var(--dark-brown);
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 1rem;
+            color: var(--charcoal);
+            opacity: 0.8;
+            font-weight: 600;
+        }
+
+        /* Featured Room */
+        .featured-room {
+            background-color: #f4efe6;
+            border-radius: 15px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: row;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.04);
+        }
+
+        .featured-room-img {
+            flex: 1;
+            min-height: 400px;
+        }
+
+        .featured-room-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            cursor: pointer;
+        }
+
+        .featured-room-content {
+            flex: 1;
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .featured-room-content h2 {
+            font-size: 2.2rem;
+            color: var(--dark-brown);
+            margin-bottom: 20px;
+        }
+
+        .featured-room-content p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.85;
+        }
+
+        /* Rooms Section & Gallery */
+        .rooms-info-box {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            border-right: 4px solid var(--gold);
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+        }
+
+        .rooms-info-item span {
+            display: block;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        .rooms-info-item strong {
+            font-size: 1.4rem;
+            color: var(--dark-brown);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            height: 320px;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(to top, rgba(38,38,38,0.8), transparent);
+            color: var(--white);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Plateau Section */
+        .plateau-section {
+            background: linear-gradient(135deg, var(--dark-brown) 0%, #1a120c 100%);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .plateau-section .section-title h2 {
+            color: var(--white);
+        }
+
+        .plateau-boxes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .plateau-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(197, 160, 89, 0.3);
+            padding: 40px 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .plateau-box h3 {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        /* Pyramids Experience Banner */
+        .pyramids-banner {
+            height: 500px;
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('7f33387e-5294-411b-b9cf-310a56008aa2.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+        }
+
+        .pyramids-banner h2 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .pyramids-banner p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin-bottom: 20px;
+        }
+
+        .location-badge {
+            background: var(--gold);
+            padding: 5px 15px;
+            border-radius: 4px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        /* Location Section */
+        .location-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .location-details h3 {
+            font-size: 2rem;
+            color: var(--dark-brown);
+            margin-bottom: 20px;
+        }
+
+        .location-details p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.85;
+        }
+
+        .map-box {
+            width: 100%;
+            height: 400px;
+            background: #e5e5e5;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 1.1rem;
+        }
+
+        /* بطاقات الأسعار وخدمات الحجز (بديل الاستثمار العقاري) */
+        .booking-options-section {
+            background-color: #f4efe6;
+        }
+
+        .booking-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .booking-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 10px;
+            border-top: 4px solid var(--gold);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .booking-card h3 {
+            font-size: 1.5rem;
+            color: var(--dark-brown);
+            margin-bottom: 15px;
+        }
+
+        .booking-card .price {
+            font-size: 2rem;
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .booking-card p {
+            font-size: 0.95rem;
+            color: var(--charcoal);
+            opacity: 0.8;
+            margin-bottom: 25px;
+        }
+
+        /* Call To Action & Lead Form Section */
+        .cta-section {
+            background-image: linear-gradient(rgba(38,38,38,0.8), rgba(38,38,38,0.9)), url('7f33387e-5294-411b-b9cf-310a56008aa2.jpg');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--white);
+            padding: 100px 20px;
+        }
+
+        .cta-section h2 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            max-width: 600px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* نموذج الحجز المباشر (Lead Capture Form) */
+        .lead-form-container {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(197, 160, 89, 0.4);
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 650px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            text-align: right;
+        }
+
+        .lead-form-container h3 {
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: var(--sand);
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--white);
+            font-family: 'Cairo', sans-serif;
+            font-size: 1rem;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            border-color: var(--gold);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .form-group select option {
+            background: var(--dark-brown);
+            color: var(--white);
+        }
+
+        /* زر العودة إلى الأعلى (Scroll to Top) */
+        .scroll-top-btn {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: var(--gold);
+            color: var(--white);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 1500;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .scroll-top-btn.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top-btn:hover {
+            background-color: var(--gold-hover);
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--charcoal);
+            color: var(--sand);
+            padding: 60px 8% 30px 8%;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 40px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: 2px;
+        }
+
+        .footer-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links li a {
+            text-decoration: none;
+            color: var(--sand);
+            opacity: 0.8;
+            transition: var(--transition);
+        }
+
+        .footer-links li a:hover {
+            opacity: 1;
+            color: var(--gold);
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 15px;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background: var(--gold);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.6;
+        }
+
+        /* Lightbox Modal */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90vh;
+            border-radius: 5px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+            color: white;
+            font-size: 2.5rem;
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 { font-size: 2.6rem; }
+            .split-layout, .location-container, .featured-room { flex-direction: column; }
+            .plateau-boxes, .booking-grid { grid-template-columns: repeat(2, 1fr); }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .hero-indicators { display: none; }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 { font-size: 2rem; }
+            .plateau-boxes, .booking-grid, .gallery-grid { grid-template-columns: 1fr; }
+            nav ul { display: none; }
+            .menu-toggle { display: block; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header id="header">
+        <a href="#" class="logo" data-ar="PYRAMIDS VIEW" data-en="PYRAMIDS VIEW">PYRAMIDS VIEW</a>
+        <nav>
+            <ul>
+                <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="#about" data-ar="عن الفندق" data-en="About">عن الفندق</a></li>
+                <li><a href="#rooms" data-ar="الغرف" data-en="Rooms">الغرف</a></li>
+                <li><a href="#atrium" data-ar="المرافق" data-en="Facilities">المرافق</a></li>
+                <li><a href="#plateau" data-ar="البلاتوه" data-en="Plateau">البلاتوه</a></li>
+                <li><a href="#gallery" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+                <li><a href="#location" data-ar="الموقع" data-en="Location">الموقع</a></li>
+                <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+                <li>
+                    <div class="controls-box">
+                        <button class="currency-switch" id="currencySwitch" onclick="toggleCurrency()">EGP</button>
+                        <button class="lang-switch" id="langSwitch" onclick="toggleLanguage()">EN</button>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </header>
+
+    <!-- الهيرو -->
+    <section class="hero" id="home">
+        <span class="hero-badge" data-ar="على سفح أهرامات الجيزة" data-en="At the Foot of the Giza Pyramids">على سفح أهرامات الجيزة</span>
+        <h1 data-ar="إقامة استثنائية على سفح الأهرامات" data-en="An Exceptional Stay at the Pyramids' Foot">إقامة استثنائية على سفح الأهرامات</h1>
+        <p data-ar="فندق مميز يجمع بين رحابة المساحات، الراحة، والخصوصية في قلب الجيزة" data-en="A distinctive hotel combining spaciousness, comfort, and privacy in the heart of Giza">فندق مميز يجمع بين رحابة المساحات، الراحة، والخصوصية في قلب الجيزة</p>
+        <div class="hero-buttons">
+            <a href="#contact" class="btn btn-gold" data-ar="احجز إقامتك الآن" data-en="Book Your Stay Now">احجز إقامتك الآن</a>
+            <a href="#about" class="btn btn-outline" data-ar="اكتشف الفندق" data-en="Discover Hotel">اكتشف الفندق</a>
+        </div>
+        
+        <!-- المؤشرات السريعة -->
+        <div class="hero-indicators">
+            <div class="indicator-item">
+                <h3>2000 م²</h3>
+                <p data-ar="المساحة الإجمالية" data-en="Total Area">المساحة الإجمالية</p>
+            </div>
+            <div class="indicator-item">
+                <h3>18</h3>
+                <p data-ar="غرفة إجمالاً" data-en="Total Rooms">غرفة إجمالاً</p>
+            </div>
+            <div class="indicator-item">
+                <h3>750 م²</h3>
+                <p data-ar="مساحة البلاتوه" data-en="Plateau Area">مساحة البلاتوه</p>
+            </div>
+            <div class="indicator-item">
+                <h3>13 م</h3>
+                <p data-ar="ارتفاع البلاتوه" data-en="Plateau Height">ارتفاع البلاتوه</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atrium & Pool Section -->
+    <section class="atrium-section" id="atrium">
+        <img src="14e0c843-8734-4931-bf1e-b9dc93325e6d.jpg" alt="Atrium & Pool" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1;">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(38, 38, 38, 0.75), rgba(38, 38, 38, 0.85)); z-index: 2;"></div>
+        
+        <div style="position: relative; z-index: 3;">
+            <div class="section-title">
+                <span data-ar="التصميم المعماري الفريد" data-en="Unique Architectural Design">التصميم المعماري الفريد</span>
+                <h2 data-ar="تجربة معمارية مختلفة" data-en="A Different Architectural Experience">تجربة معمارية مختلفة</h2>
+            </div>
+            <div class="atrium-content-box">
+                <p data-ar="يتميز الفندق بمساحة داخلية واسعة ذات تصميم مفتوح يضم Atrium مميزًا مع حمام سباحة داخلي، يمنح المكان طابعًا فريدًا ومختلفًا يجمع بين الفخامة العصرية والرحابة المعمارية." data-en="The hotel features a spacious interior with an open design including a distinctive atrium and an indoor pool, giving the place a unique character combining modern luxury and architectural spaciousness.">يتميز الفندق بمساحة داخلية واسعة ذات تصميم مفتوح يضم Atrium مميزًا مع حمام سباحة داخلي، يمنح المكان طابعًا فريدًا ومختلفًا يجمع بين الفخامة العصرية والرحابة المعمارية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- المقدمة (Introduction) -->
+    <section id="about">
+        <div class="split-layout">
+            <div class="split-text">
+                <span data-ar="فندق بوتيكي فاخر" data-en="Luxury Boutique Hotel">فندق بوتيكي فاخر</span>
+                <h2 data-ar="مساحة استثنائية... وتجربة إقامة مختلفة" data-en="Exceptional Space... Different Stay Experience">مساحة استثنائية... وتجربة إقامة مختلفة</h2>
+                <p data-ar="يمتد الفندق على مساحة إجمالية تبلغ 2000 متر مربع، ويوفر بيئة إقامة واسعة ومريحة تضم 18 غرفة، إلى جانب مساحات تخزين وخدمات مساندة، مع تصميم داخلي يمنح الضيوف شعورًا بالرحابة والخصوصية." data-en="The hotel spans a total area of 2,000 square meters, offering a spacious and comfortable accommodation environment with 18 rooms, alongside storage spaces and supporting services, with an interior design giving guests a sense of spaciousness and privacy.">يمتد الفندق على مساحة إجمالية تبلغ 2000 متر مربع، ويوفر بيئة إقامة واسعة ومريحة تضم 18 غرفة، إلى جانب مساحات تخزين وخدمات مساندة، مع تصميم داخلي يمنح الضيوف شعورًا بالرحابة والخصوصية.</p>
+            </div>
+            <div class="split-img">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.24 PM (4).jpeg" alt="التصميم الداخلي للغرف والتجهيزات" onclick="openLightbox(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <!-- المميزات الرئيسية -->
+    <section style="background-color: #f4efe6;">
+        <div class="section-title">
+            <span data-ar="مواصفات الفندق" data-en="Hotel Specifications">مواصفات الفندق</span>
+            <h2 data-ar="تفاصيل تجعل إقامتك مختلفة" data-en="Details That Make Your Stay Different">تفاصيل تجعل إقامتك مختلفة</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-vector-square"></i>
+                <h3>2000 م²</h3>
+                <p data-ar="المساحة الإجمالية" data-en="Total Area">المساحة الإجمالية</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-door-open"></i>
+                <h3>18</h3>
+                <p data-ar="غرفة فندقية" data-en="Hotel Rooms">غرفة فندقية</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-layer-group"></i>
+                <h3>750 م²</h3>
+                <p data-ar="مساحة البلاتوه" data-en="Plateau Area">مساحة البلاتوه</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-ruler-vertical"></i>
+                <h3>13 م</h3>
+                <p data-ar="ارتفاع البلاتوه" data-en="Plateau Height">ارتفاع البلاتوه</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الغرف المميز -->
+    <section>
+        <div class="featured-room">
+            <div class="featured-room-img">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.23 PM (2).jpeg" alt="غرفة فاخرة بسرير كبير ومنطقة جلوس" onclick="openLightbox(this.src)">
+            </div>
+            <div class="featured-room-content">
+                <span data-ar="جناح الإقامة الفاخر" data-en="Luxury Accommodation Suite">جناح الإقامة الفاخر</span>
+                <h2 data-ar="مساحات رحبة... وإقامة أكثر راحة" data-en="Spacious Areas... More Comfortable Stay">مساحات رحبة... وإقامة أكثر راحة</h2>
+                <p data-ar="غرف واسعة بتصميم داخلي هادئ، أرضيات أنيقة، أثاث عملي، وإضاءة دافئة تمنح الضيوف إحساسًا بالراحة والخصوصية طوال فترة إقامتهم." data-en="Spacious rooms with calm interior design, elegant flooring, functional furniture, and warm lighting giving guests a sense of comfort and privacy throughout their stay.">غرف واسعة بتصميم داخلي هادئ، أرضيات أنيقة، أثاث عملي، وإضاءة دافئة تمنح الضيوف إحساسًا بالراحة والخصوصية طوال فترة إقامتهم.</p>
+                <div>
+                    <a href="#rooms" class="btn btn-gold" data-ar="استكشف الغرف" data-en="Explore Rooms">استكشف الغرف</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الغرف -->
+    <section id="rooms" style="background-color: #f4efe6;">
+        <div class="section-title">
+            <span data-ar="الإقامة والراحة" data-en="Accommodation & Comfort">الإقامة والراحة</span>
+            <h2 data-ar="غرف واسعة لراحة استثنائية" data-en="Spacious Rooms for Exceptional Comfort">غرف واسعة لراحة استثنائية</h2>
+            <p style="margin-top: 15px; opacity: 0.8;" data-ar="تم تصميم الغرف بمساحات رحبة وأثاث عملي يمنح الضيوف تجربة إقامة مريحة، مع تكييف معظم الغرف." data-en="Rooms are designed with generous spaces and functional furniture to give guests a comfortable stay experience, with most rooms air-conditioned.">تم تصميم الغرف بمساحات رحبة وأثاث عملي يمنح الضيوف تجربة إقامة مريحة، مع تكييف معظم الغرف.</p>
+        </div>
+
+        <div class="rooms-info-box">
+            <div class="rooms-info-item">
+                <span data-ar="إجمالي الغرف" data-en="Total Rooms">إجمالي الغرف</span>
+                <strong data-ar="18 غرفة إجمالًا" data-en="18 Rooms in Total">18 غرفة إجمالًا</strong>
+            </div>
+            <div class="rooms-info-item">
+                <span data-ar="الغرف المكيفة" data-en="Air-Conditioned">الغرف المكيفة</span>
+                <strong data-ar="15 غرفة مكيفة" data-en="15 AC Rooms">15 غرفة مكيفة</strong>
+            </div>
+            <div class="rooms-info-item">
+                <span data-ar="الغرف العادية" data-en="Standard Rooms">الغرف العادية</span>
+                <strong data-ar="3 غرف غير مكيفة" data-en="3 Non-AC Rooms">3 غرف غير مكيفة</strong>
+            </div>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.23 PM (1).jpeg" alt="غرفة الثلاثة أسرّة">
+                <div class="gallery-overlay">
+                    <h4 data-ar="غرفة الثلاثة أسرّة" data-en="Triple Room">غرفة الثلاثة أسرّة</h4>
+                    <p data-ar="مساحة واسعة تناسب العائلات" data-en="Spacious area suitable for families">مساحة واسعة تناسب العائلات</p>
+                </div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.24 PM (2).jpeg" alt="الغرفة ذات السريرين">
+                <div class="gallery-overlay">
+                    <h4 data-ar="غرفة بسريرين" data-en="Twin Room">غرفة بسريرين</h4>
+                    <p data-ar="إضاءة مريحة وتجهيزات كاملة" data-en="Comfortable lighting and full amenities">إضاءة مريحة وتجهيزات كاملة</p>
+                </div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.24 PM (3).jpeg" alt="غرفة السرير الكبير">
+                <div class="gallery-overlay">
+                    <h4 data-ar="غرفة بسرير كبير" data-en="King Room">غرفة بسرير كبير</h4>
+                    <p data-ar="تصميم دافئ وفسيح" data-en="Warm and spacious design">تصميم دافئ وفسيح</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- البلاتوه / الاستوديو -->
+    <section class="plateau-section" id="plateau">
+        <div class="section-title">
+            <span data-ar="مساحات متعددة الاستخدامات" data-en="Multipurpose Spaces">مساحات متعددة الاستخدامات</span>
+            <h2 style="color: var(--white);" data-ar="بلاتوه بمساحة 750 مترًا مربعًا" data-en="750 SqM Plateau">بلاتوه بمساحة 750 مترًا مربعًا</h2>
+            <p style="color: var(--sand); opacity: 0.9; margin-top: 15px;" data-ar="يضم الفندق بلاتوه بمساحة 750 مترًا مربعًا وارتفاع يصل إلى 13 مترًا، متاح للحجز لإقامة الفعّاليات والأنشطة المختلفة." data-en="The hotel includes a 750 square meter plateau with a height of up to 13 meters, available for booking to host various events and activities.">يضم الفندق بلاتوه بمساحة 750 مترًا مربعًا وارتفاع يصل إلى 13 مترًا، متاح للحجز لإقامة الفعّاليات والأنشطة المختلفة.</p>
+        </div>
+        <div class="plateau-boxes">
+            <div class="plateau-box">
+                <h3>750 م²</h3>
+                <p data-ar="مساحة البلاتوه" data-en="Plateau Area">مساحة البلاتوه</p>
+            </div>
+            <div class="plateau-box">
+                <h3>13 م</h3>
+                <p data-ar="الارتفاع الكامل" data-en="Full Height">الارتفاع الكامل</p>
+            </div>
+            <div class="plateau-box">
+                <i class="fas fa-calendar-check" style="font-size: 2rem; color: var(--gold); margin-bottom: 15px;"></i>
+                <p style="font-weight: 700; font-size: 1.1rem;" data-ar="متاح لحجز الفعّاليات والأنشطة" data-en="Available for Events & Activities">متاح لحجز الفعّاليات والأنشطة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- تجربة الأهرامات -->
+    <div class="pyramids-banner">
+        <span class="location-badge">GIZA • EGYPT</span>
+        <h2 data-ar="الأهرامات... على بُعد خطوات من إقامتك" data-en="The Pyramids... Steps Away From Your Stay">الأهرامات... على بُعد خطوات من إقامتك</h2>
+        <p data-ar="استمتع بموقع استثنائي في منطقة الأهرامات، حيث يلتقي التاريخ المصري العريق مع الراحة والمساحات الفندقية الحديثة." data-en="Enjoy an exceptional location in the Pyramids area, where ancient Egyptian history meets modern comfort and hotel spaces.">استمتع بموقع استثنائي في منطقة الأهرامات، حيث يلتقي التاريخ المصري العريق مع الراحة والمساحات الفندقية الحديثة.</p>
+    </div>
+
+    <!-- الموقع -->
+    <section id="location">
+        <div class="location-container">
+            <div class="location-details">
+                <span data-ar="الموقع الجغرافي" data-en="Geographical Location">الموقع الجغرافي</span>
+                <h2 data-ar="موقع استثنائي في قلب الجيزة" data-en="Exceptional Location in the Heart of Giza">موقع استثنائي في قلب الجيزة</h2>
+                <p data-ar="يتمتع الفندق بموقع فريد يضعك بالقرب من أعظم عجائب العالم القديم، مع سهولة الوصول والتنقل." data-en="The hotel enjoys a unique location placing you close to the greatest wonders of the ancient world, with easy access and transport.">يتمتع الفندق بموقع فريد يضعك بالقرب من أعظم عجائب العالم القديم، مع سهولة الوصول والتنقل.</p>
+                <div style="background: var(--sand); padding: 20px; border-radius: 8px; margin-bottom: 25px; border-right: 4px solid var(--gold);">
+                    <strong data-ar="العنوان:" data-en="Address:">العنوان:</strong> <span data-ar="على سفح الأهرامات – الجيزة – مصر" data-en="At the Foot of the Pyramids – Giza – Egypt">على سفح الأهرامات – الجيزة – مصر</span>
+                </div>
+                <a href="#contact" class="btn btn-gold" data-ar="عرض الموقع على الخريطة" data-en="View Location on Map">عرض الموقع على الخريطة</a>
+            </div>
+            <div class="map-box">
+                <div style="text-align: center;">
+                    <i class="fas fa-map-marked-alt" style="font-size: 3rem; color: var(--gold); margin-bottom: 10px;"></i>
+                    <p data-ar="على سفح الأهرامات – الجيزة – مصر" data-en="At the Foot of the Pyramids – Giza – Egypt">على سفح الأهرامات – الجيزة – مصر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المعرض -->
+    <section id="gallery" style="background-color: #f4efe6;">
+        <div class="section-title">
+            <span data-ar="معرض الصور" data-en="Photo Gallery">معرض الصور</span>
+            <h2 data-ar="اكتشف المكان" data-en="Discover the Place">اكتشف المكان</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.24 PM (4).jpeg" alt="تفاصيل الفندق">
+                <div class="gallery-overlay"><p data-ar="التفاصيل الداخلية" data-en="Interior Details">التفاصيل الداخلية</p></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.23 PM (2).jpeg" alt="الغرفة الفاخرة">
+                <div class="gallery-overlay"><p data-ar="غرفة الضيوف الرئيسية" data-en="Main Guest Room">غرفة الضيوف الرئيسية</p></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.23 PM (1).jpeg" alt="غرفة الأسرّة المتعددة">
+                <div class="gallery-overlay"><p data-ar="غرفة متعددة الأسرّة" data-en="Multi-Bed Room">غرفة متعددة الأسرّة</p></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.24 PM (5).jpeg" alt="الإطلالة الداخلية على البلكونة">
+                <div class="gallery-overlay"><p data-ar="مساحات رحبة وإضاءة طبيعية" data-en="Spacious Areas & Natural Lighting">مساحات رحبة وإضاءة طبيعية</p></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.24 PM (2).jpeg" alt="الغرفة ذات السريرين">
+                <div class="gallery-overlay"><p data-ar="غرفة بسريرين" data-en="Twin Room">غرفة بسريرين</p></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                <img src="WhatsApp Image 2026-08-09 at 12.31.23 PM.jpeg" alt="الحمام والتفاصيل">
+                <div class="gallery-overlay"><p data-ar="التجهيزات الصحية الفاخرة" data-en="Luxury Bathroom Amenities">التجهيزات الصحية الفاخرة</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم خيارات الحجز والأسعار الاسترشادية (مع دعم العملات) -->
+    <section class="booking-options-section">
+        <div class="section-title">
+            <span data-ar="خطط الحجز والإقامة" data-en="Booking & Stay Plans">خطط الحجز والإقامة</span>
+            <h2 data-ar="باقات الإقامة والفعاليات" data-en="Stay & Event Packages">باقات الإقامة والفعاليات</h2>
+            <p style="margin-top: 15px; opacity: 0.85;" data-ar="اختر باقة الإقامة المناسبة لك أو تواصل معنا لحجز فترات مخصصة." data-en="Choose the right stay package for you or contact us to book custom periods.">اختر باقة الإقامة المناسبة لك أو تواصل معنا لحجز فترات مخصصة.</p>
+        </div>
+        <div class="booking-grid">
+            <div class="booking-card">
+                <div>
+                    <h3 data-ar="الغرفة القياسية / الثنائية" data-en="Standard / Twin Room">الغرفة القياسية / الثنائية</h3>
+                    <div class="price"><span class="price-val" data-egp="2500" data-usd="50" data-eur="45">2500</span> <span class="curr-symbol">ج.م</span> <span style="font-size: 0.9rem; font-weight: normal;" data-ar="/ ليلة" data-en="/ night">/ ليلة</span></div>
+                    <p data-ar="إقامة مريحة تشمل التجهيزات الأساسية لشخصين مع إطلالة هادئة." data-en="Comfortable stay including basic amenities for two with a quiet view.">إقامة مريحة تشمل التجهيزات الأساسية لشخصين مع إطلالة هادئة.</p>
+                </div>
+                <a href="#contact" class="btn btn-gold" style="width: 100%;" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+            </div>
+            <div class="booking-card" style="border-top-color: var(--dark-brown);">
+                <div>
+                    <h3 data-ar="الجناح العائلي (ثلاثي)" data-en="Family Suite (Triple)">الجناح العائلي (ثلاثي)</h3>
+                    <div class="price"><span class="price-val" data-egp="3800" data-usd="75" data-eur="70">3800</span> <span class="curr-symbol">ج.م</span> <span style="font-size: 0.9rem; font-weight: normal;" data-ar="/ ليلة" data-en="/ night">/ ليلة</span></div>
+                    <p data-ar="مساحة أوسع تناسب العائلات مع كامل التجهيزات الفندقية المكيفة." data-en="Wider space suitable for families with full air-conditioned hotel amenities.">مساحة أوسع تناسب العائلات مع كامل التجهيزات الفندقية المكيفة.</p>
+                </div>
+                <a href="#contact" class="btn btn-gold" style="width: 100%;" data-ar="احجز الآن" data-en="Book Now">احجز الآن</a>
+            </div>
+            <div class="booking-card">
+                <div>
+                    <h3 data-ar="حجز البلاتوه (للفعاليات)" data-en="Plateau Booking (Events)">حجز البلاتوه (للفعاليات)</h3>
+                    <div class="price"><span class="price-val" data-egp="15000" data-usd="300" data-eur="280">15000</span> <span class="curr-symbol">ج.م</span> <span style="font-size: 0.9rem; font-weight: normal;" data-ar="/ يوم" data-en="/ day">/ يوم</span></div>
+                    <p data-ar="مساحة 750 مترًا وارتفاع 13 مترًا مجهزة لاستضافة الأنشطة والفعاليات." data-en="750 sqm space and 13m height equipped to host activities and events.">مساحة 750 مترًا وارتفاع 13 مترًا مجهزة لاستضافة الأنشطة والفعاليات.</p>
+                </div>
+                <a href="#contact" class="btn btn-gold" style="width: 100%;" data-ar="استعلم عن التوافر" data-en="Check Availability">استعلم عن التوافر</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action & Lead Form Section -->
+    <section class="cta-section" id="contact">
+        <h2 data-ar="احجز إقامتك أو استفسر عن المواعيد المتاحة" data-en="Book Your Stay or Inquire About Available Dates">احجز إقامتك أو استفسر عن المواعيد المتاحة</h2>
+        <p data-ar="للحجز لفترات معينة أو الاستعلام عن تفاصيل الأسعار، تواصل معنا الآن." data-en="To book for specific periods or inquire about pricing details, contact us now.">للحجز لفترات معينة أو الاستعلام عن تفاصيل الأسعار، تواصل معنا الآن.</p>
+        
+        <div class="cta-buttons">
+            <a href="https://wa.me/" class="btn btn-gold" target="_blank"><i class="fab fa-whatsapp"></i> <span data-ar="تواصل عبر واتساب" data-en="Contact via WhatsApp">تواصل عبر واتساب</span></a>
+            <a href="tel:+" class="btn btn-outline"><i class="fas fa-calendar-alt"></i> <span data-ar="اتصل بحجز الغرف" data-en="Call Room Reservation">اتصل بحجز الغرف</span></a>
+        </div>
+
+        <!-- نموذج الاتصال المباشر (Lead Capture Form) -->
+        <div class="lead-form-container">
+            <h3 data-ar="نموذج الحجز والاستعلام السريع" data-en="Quick Booking & Inquiry Form">نموذج الحجز والاستعلام السريع</h3>
+            <form onsubmit="event.preventDefault(); alert(currentLang === 'ar' ? 'تم إرسال طلب حجزك بنجاح وسنتواصل معك لتأكيد المواعيد!' : 'Your booking request has been sent successfully and we will contact you to confirm dates!');">
+                <div class="form-group">
+                    <label data-ar="الاسم الكامل" data-en="Full Name">الاسم الكامل</label>
+                    <input type="text" required placeholder="" data-ar-placeholder="أدخل اسمك الكريم" data-en-placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                    <input type="email" required placeholder="" data-ar-placeholder="name@example.com" data-en-placeholder="name@example.com">
+                </div>
+                <div class="form-group">
+                    <label data-ar="رقم الهاتف (واتساب)" data-en="Phone Number (WhatsApp)">رقم الهاتف (واتساب)</label>
+                    <input type="tel" required placeholder="" data-ar-placeholder="010xxxxxxxx" data-en-placeholder="+20xxxxxxxxxx">
+                </div>
+                <div class="form-group">
+                    <label data-ar="نوع الحجز / الطلب" data-en="Booking Type / Request">نوع الحجز / الطلب</label>
+                    <select>
+                        <option data-ar="حجز إقامة غرف" data-en="Rooms Stay Booking">حجز إقامة غرف</option>
+                        <option data-ar="حجز البلاتوه للفعاليات" data-en="Plateau Event Booking">حجز البلاتوه للفعاليات</option>
+                        <option data-ar="استعلام عام عن الأسعار والتواريخ" data-en="General Inquiry on Prices & Dates">استعلام عام عن الأسعار والتواريخ</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 10px;" data-ar="إرسال طلب الحجز" data-en="Submit Booking Request">إرسال طلب الحجز</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">PYRAMIDS VIEW</div>
+            <ul class="footer-links">
+                <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="#about" data-ar="عن الفندق" data-en="About">عن الفندق</a></li>
+                <li><a href="#rooms" data-ar="الغرف" data-en="Rooms">الغرف</a></li>
+                <li><a href="#plateau" data-ar="البلاتوه" data-en="Plateau">البلاتوه</a></li>
+                <li><a href="#gallery" data-ar="المعرض" data-en="Gallery">المعرض</a></li>
+                <li><a href="#location" data-ar="الموقع" data-en="Location">الموقع</a></li>
+                <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+            </ul>
+            <div class="footer-social">
+                <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:info@example.com"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+"><i class="fas fa-phone-alt"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-ar="فندق على سفح الأهرامات – الجيزة – مصر &copy; 2026. جميع الحقوق محفوظة." data-en="Hotel at the Foot of the Pyramids – Giza – Egypt &copy; 2026. All rights reserved.">فندق على سفح الأهرامات – الجيزة – مصر &copy; 2026. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- زر العودة إلى الأعلى (Scroll to Top) -->
+    <a href="#home" class="scroll-top-btn" id="scrollTopBtn" title="العودة إلى الأعلى"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Lightbox Modal Box -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="صورة مكبرة">
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            if (window.scrollY > 400) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+
+        function openLightbox(imgSrc) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = imgSrc;
+            lightbox.style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('nav ul');
+        menuToggle.addEventListener('click', () => {
+            if (navUl.style.display === 'flex') {
+                navUl.style.display = 'none';
+            } else {
+                navUl.style.display = 'flex';
+                navUl.style.flexDirection = 'column';
+                navUl.style.position = 'absolute';
+                navUl.style.top = '70px';
+                navUl.style.right = '0';
+                navUl.style.background = 'var(--white)';
+                navUl.style.width = '100%';
+                navUl.style.padding = '20px';
+                navUl.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
+                
+                const links = navUl.querySelectorAll('a');
+                links.forEach(l => l.style.color = 'var(--charcoal)');
+            }
+        });
+
+        // نظام تبديل اللغات (Arabic / English Switch)
+        let currentLang = 'ar';
+        function toggleLanguage() {
+            const htmlTag = document.documentElement;
+            const langSwitchBtn = document.getElementById('langSwitch');
+            
+            if (currentLang === 'ar') {
+                currentLang = 'en';
+                htmlTag.setAttribute('lang', 'en');
+                htmlTag.setAttribute('dir', 'ltr');
+                langSwitchBtn.textContent = 'AR';
+            } else {
+                currentLang = 'ar';
+                htmlTag.setAttribute('lang', 'ar');
+                htmlTag.setAttribute('dir', 'rtl');
+                langSwitchBtn.textContent = 'EN';
+            }
+
+            // تحديث العناصر النصية التي تحمل سمات اللغات
+            document.querySelectorAll('[data-ar]').forEach(el => {
+                if (currentLang === 'en' && el.hasAttribute('data-en')) {
+                    el.textContent = el.getAttribute('data-en');
+                } else if (currentLang === 'ar' && el.hasAttribute('data-ar')) {
+                    el.textContent = el.getAttribute('data-ar');
+                }
+            });
+
+            // تحديث الحقول النصية (Placeholders)
+            document.querySelectorAll('[data-ar-placeholder]').forEach(input => {
+                if (currentLang === 'en' && input.hasAttribute('data-en-placeholder')) {
+                    input.setAttribute('placeholder', input.getAttribute('data-en-placeholder'));
+                } else if (currentLang === 'ar' && input.hasAttribute('data-ar-placeholder')) {
+                    input.setAttribute('placeholder', input.getAttribute('data-ar-placeholder'));
+                }
+            });
+        }
+
+        // نظام تبديل العملات (Multi-Currency Support: EGP / USD / EUR)
+        let currentCurrency = 'EGP';
+        function toggleCurrency() {
+            const currencySwitchBtn = document.getElementById('currencySwitch');
+            
+            if (currentCurrency === 'EGP') {
+                currentCurrency = 'USD';
+                currencySwitchBtn.textContent = 'USD';
+            } else if (currentCurrency === 'USD') {
+                currentCurrency = 'EUR';
+                currencySwitchBtn.textContent = 'EUR';
+            } else {
+                currentCurrency = 'EGP';
+                currencySwitchBtn.textContent = 'EGP';
+            }
+
+            // تحديث قيم الأسعار ورموز العملات في الصفحة
+            document.querySelectorAll('.price-val').forEach(priceEl => {
+                if (currentCurrency === 'EGP') {
+                    priceEl.textContent = priceEl.getAttribute('data-egp');
+                } else if (currentCurrency === 'USD') {
+                    priceEl.textContent = priceEl.getAttribute('data-usd');
+                } else if (currentCurrency === 'EUR') {
+                    priceEl.textContent = priceEl.getAttribute('data-eur');
+                }
+            });
+
+            document.querySelectorAll('.curr-symbol').forEach(symbolEl => {
+                if (currentCurrency === 'EGP') {
+                    symbolEl.textContent = currentLang === 'ar' ? 'ج.م' : 'EGP';
+                } else if (currentCurrency === 'USD') {
+                    symbolEl.textContent = '$';
+                } else if (currentCurrency === 'EUR') {
+                    symbolEl.textContent = '€';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
